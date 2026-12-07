@@ -1,0 +1,106 @@
+/* VOICE occasion: a small leather atelier's shop window, warm and confident
+   IDEA a hang-tag and stitched leather: dashed stitch lines, tag-shaped labels, cognac hide
+   PICTURE one large drawn tote in the hero whose leather colour the visitor picks
+   COLOUR cognac #b5652b field, espresso ink #24170f, white ground, cobalt lining accent #2347c9
+   TYPE Gothic A1 800 display + Noto Sans KR text
+   LAYOUT laptop: title and swatches left, bag fills right 55%; phone: title, bag, swatches, CTA */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16100c);--ink:light-dark(#24170f,#f3e9df);--soft:light-dark(#6d5a4c,#bba898);--hide:light-dark(#b5652b,#8f4a1c);--panel:light-dark(#f6eee6,#221812);--line:light-dark(#e6d8ca,#3a2a20);--acc:light-dark(#2347c9,#8fa6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Gothic A1","Noto Sans KR",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:19px}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid currentColor;background:transparent;color:inherit;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover{transform:translateY(-1px)}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--hide);color:#fff;border-bottom:2px dashed rgba(255,255,255,.45)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+.logo{font:800 22px "Gothic A1",sans-serif;text-decoration:none;margin-right:auto}
+.links{display:flex;flex-wrap:wrap;gap:4px 20px}
+.links a{text-decoration:none;font-weight:500;padding:8px 0}
+.links a:hover{text-decoration:underline}
+.cart{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:rgba(0,0,0,.18);border:0;color:#fff;font-weight:700}
+.cart b{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:12px;background:#fff;color:var(--hide);font-size:13px}
+/* hero */
+.hero{background:var(--hide);color:#fff;padding-top:clamp(24px,3vw,48px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:32px;align-items:end}
+.hero h1{font-size:clamp(40px,5.4vw,68px);margin-bottom:20px}
+.hero p.lead{font-size:18px;max-width:30em;margin:0 0 28px;color:rgba(255,255,255,.9)}
+.htext{padding-bottom:clamp(32px,5vw,72px)}
+.pick{background:rgba(0,0,0,.16);border:2px dashed rgba(255,255,255,.4);border-radius:18px;padding:18px 20px;margin-bottom:28px}
+.pick .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.pick .row strong{font-size:18px}
+.price{white-space:nowrap;font-variant-numeric:tabular-nums}
+.sw{display:flex;gap:12px;flex-wrap:wrap}
+.sw button{width:44px;height:44px;border-radius:50%;border:3px solid rgba(255,255,255,.35);background:var(--c)}
+.sw button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 3px rgba(0,0,0,.25)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn.solid{background:#fff;color:#24170f;border-color:#fff}
+.fig{position:relative;min-height:440px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+#heroBag path,#heroBag rect,#heroBag ellipse{transition:fill .5s}
+/* perks */
+.perks{background:var(--panel);padding-block:22px}
+.perks .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.perks div{display:flex;gap:12px;align-items:center}
+.perks svg{flex:none;width:36px;height:36px;color:var(--hide)}
+.perks b{display:block;font-size:15px}.perks span{font-size:14px;color:var(--soft)}
+/* products */
+.head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px;margin-bottom:28px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-weight:500}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{display:flex;flex-direction:column;border-radius:20px;background:var(--panel);overflow:hidden}
+.card .art{position:relative;aspect-ratio:5/4;display:grid;place-items:center}
+.card .art svg{width:78%;height:auto}
+.tag{position:absolute;top:16px;left:16px;padding:4px 14px 4px 22px;background:var(--bg);color:var(--ink);font-size:13px;font-weight:700;clip-path:polygon(10px 0,100% 0,100% 100%,10px 100%,0 50%)}
+.card .info{padding:16px 20px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+.card .info p{margin:0;font-size:14px;color:var(--soft);grid-column:1/-1}
+.card .info .price{font-weight:700;font-size:17px}
+.card .add{grid-column:1/-1;margin-top:12px;min-height:44px;border-radius:12px;border:1.5px dashed var(--ink);background:transparent;color:var(--ink);font-weight:700}
+.card .add.done{background:var(--ink);color:var(--bg);border-style:solid}
+.empty{grid-column:1/-1;text-align:center;color:var(--soft);padding:40px}
+/* craft */
+.craft{background:#24170f;color:#f3e9df}
+.craft .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px}
+.craft p.lead{color:#cdbcab;margin:16px 0 0}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:start;padding:20px;border:1.5px dashed #5a4434;border-radius:18px}
+.steps svg{width:72px;height:72px}
+.steps p{margin:6px 0 0;color:#cdbcab;font-size:15px}
+/* care + faq */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;color:var(--soft);font-size:14px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+details p{margin:8px 0 0;color:var(--soft)}
+/* newsletter */
+.news{background:var(--hide);color:#fff}
+.news .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.news p{margin:12px 0 0;color:rgba(255,255,255,.9)}
+form{display:flex;flex-wrap:wrap;gap:12px}
+form input{flex:1 1 220px;min-height:52px;padding:0 18px;border-radius:999px;border:2px solid #fff;background:rgba(255,255,255,.12);color:#fff;font:16px "Noto Sans KR",sans-serif}
+form input::placeholder{color:rgba(255,255,255,.75)}
+form .btn{background:#fff;color:#24170f;border-color:#fff}
+#msg{flex-basis:100%;margin:0;min-height:1.6em;font-weight:500}
+footer{background:#24170f;color:#cdbcab;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+footer b{color:#fff;display:block;margin-bottom:8px}
+footer p{margin:0}
+.note{margin-top:28px;padding-top:16px;border-top:1px dashed #5a4434;font-size:13px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.perks .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.craft .wrap,.two,.news .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.htext{padding-bottom:0;display:contents}.hero h1{order:1}.hero p.lead{order:2}.fig{order:3;min-height:320px}.pick{order:4;margin-top:-8px}.cta{order:5;padding-bottom:40px}.steps{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.perks .wrap{grid-template-columns:minmax(0,1fr)}.links{display:none}table{font-size:13px}th,td{padding:8px 4px}}
+@media(prefers-reduced-motion:reduce){#heroBag *{transition:none!important}html{scroll-behavior:auto}.btn:hover{transform:none}}

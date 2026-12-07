@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>무드레더 가방 스토어</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="주 메뉴"><div class="wrap">
+  <a class="logo" href="#top">무드레더</a>
+  <div class="links"><a href="#shop">컬렉션</a><a href="#craft">공방 이야기</a><a href="#care">관리법</a><a href="#faq">FAQ</a></div>
+  <button class="cart" id="cartBtn" type="button" aria-live="polite">장바구니 <b id="cartN">0</b></button>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div class="htext">
+    <h1>매일 드는 가방,<br>오래 쓰는 가죽</h1>
+    <p class="lead">이탈리아산 베지터블 가죽을 손바느질로 마감한 데일리 백. 쓸수록 색이 깊어지고, 수선은 평생 무상입니다.</p>
+    <div class="pick">
+      <div class="row"><strong id="pName">데일리 토트 · 코냑</strong><span class="price" id="pPrice">189,000원</span></div>
+      <div class="sw" id="sw" role="group" aria-label="가죽 색상 선택"></div>
+    </div>
+    <div class="cta"><button class="btn solid" type="button" id="heroAdd">장바구니 담기</button><a class="btn" href="#shop">전체 컬렉션 보기</a></div>
+  </div>
+  <div class="fig" aria-hidden="true"><svg id="heroBag" viewBox="0 0 200 200" preserveAspectRatio="xMidYMax meet"></svg></div>
+</div></header>
+
+<section class="perks" aria-label="혜택"><div class="wrap">
+  <div><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 10h19v15H3zM22 15h7l4 5v5h-11"/><circle cx="10" cy="27" r="3"/><circle cx="27" cy="27" r="3"/></svg><p><b>5만원 이상 무료배송</b><span>오후 2시 전 주문 당일 출고</span></p></div>
+  <div><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M8 28 28 8M6 10l6-6 4 4-6 6zM24 32l6-6"/><path d="M14 22l-4 4" stroke-dasharray="2 3"/></svg><p><b>평생 무상 수선</b><span>스티치·엣지 재마감</span></p></div>
+  <div><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 18a12 12 0 1 0 4-9M6 5v6h6"/></svg><p><b>14일 무료 반품</b><span>사용 전 상품 기준</span></p></div>
+  <div><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 8h24v20H6z"/><path d="M11 15h14M11 21h9"/></svg><p><b>이니셜 각인 무료</b><span>영문 최대 3자</span></p></div>
+</div></section>
+
+<section class="band" id="shop"><div class="wrap">
+  <div class="head"><h2>이번 시즌 컬렉션</h2><div class="tabs" id="tabs" role="group" aria-label="카테고리"></div></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band craft" id="craft"><div class="wrap">
+  <div><h2>한 개의 가방에<br>여섯 시간</h2><p class="lead">성수동 작은 공방에서 장인 네 명이 재단부터 마감까지 한 사람씩 맡아 만듭니다. 기계 봉제 대신 새들 스티치로 꿰매 실 하나가 끊어져도 풀리지 않습니다.</p></div>
+  <ol class="steps" id="steps"></ol>
+</div></section>
+
+<section class="band" id="care"><div class="wrap two">
+  <div>
+    <h2>가죽별 특징과 관리</h2>
+    <p style="color:var(--soft);margin:12px 0 20px">처음 받았을 때보다 6개월 뒤가 더 예쁜 가방이 되도록.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>가죽</th><th>느낌</th><th>관리 주기</th></tr></thead>
+      <tbody>
+        <tr><td><b>베지터블</b></td><td>단단하고 태닝이 잘 됨</td><td style="white-space:nowrap">3개월</td></tr>
+        <tr><td><b>소프트 카우</b></td><td>부드럽고 가벼움</td><td style="white-space:nowrap">6개월</td></tr>
+        <tr><td><b>사피아노</b></td><td>스크래치·생활방수</td><td style="white-space:nowrap">수시 닦기</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <div id="faq">
+    <h2>자주 묻는 질문</h2>
+    <div style="margin-top:12px">
+      <details open><summary>비 오는 날 들어도 되나요?</summary><p>젖었다면 마른 천으로 눌러 닦고 그늘에서 말려 주세요. 드라이어 열은 가죽을 갈라지게 합니다.</p></details>
+      <details><summary>수선은 어떻게 신청하나요?</summary><p>마이페이지에서 신청하면 택배 수거 후 7~10일 안에 돌려드립니다. 왕복 배송비도 저희가 부담합니다.</p></details>
+      <details><summary>각인은 얼마나 걸리나요?</summary><p>각인 주문은 제작 후 출고되어 영업일 기준 3일이 더 걸립니다.</p></details>
+      <details><summary>오프라인 매장이 있나요?</summary><p>성수동 공방 쇼룸을 화~토 12시부터 7시까지 엽니다. 방문 전 예약하시면 제작 과정도 보실 수 있어요.</p></details>
+    </div>
+  </div>
+</div></section>
+
+<section class="band news" id="news"><div class="wrap">
+  <div><h2>신상품 소식을 가장 먼저</h2><p>새 컬러 출시와 공방 오픈데이 소식을 한 달에 한 번 보내드려요. 첫 구매 10% 쿠폰도 함께.</p></div>
+  <form id="nf" novalidate>
+    <label for="email" style="position:absolute;left:-9999px">이메일</label>
+    <input id="email" type="email" placeholder="이메일 주소" autocomplete="email">
+    <button class="btn" type="submit">구독하기</button>
+    <p id="msg" role="status"></p>
+  </form>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><b>무드레더</b><p>서울 성동구 성수이로 00, 2층 공방 쇼룸<br>고객센터 02-555-0123 · 평일 10:00–17:00<br>hello@moodleather.example</p></div>
+  <div><b>쇼핑</b><p><a href="#shop">컬렉션</a><br><a href="#care">관리법</a><br><a href="#faq">배송·반품</a></p></div>
+  <div><b>브랜드</b><p><a href="#craft">공방 이야기</a><br><a href="#news">뉴스레터</a></p></div>
+</div><p class="wrap note">브랜드명, 상품, 가격, 주소와 연락처는 모두 예시입니다. 실제 정보로 바꿔 사용하세요. © 2026 무드레더</p></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
